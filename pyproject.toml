@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poomath"
+version = "0.1.0"
+description= " dix petits outils mathematiques en programmation orienté objet"
+readme ="README.md"
+requires-python = ">=3.9"
+license ={text='MIT'}
+authors = [{ name = "ROSETTE P. NIMY", email = "rosettenimy@gmail.com"}]
+Homepage = "https://github.com/ESORA-nm/poomath"
+Issues = "https://github.com/ESORA-nm/poomath/issues"
+classifiers = ["Programming Language :: Python 3","Topic :: Scientif/Engineering :: Mathematics","Intended Audience :: Education"]
+
+
+[tools.setuptools]
+packages = ["poomath"]

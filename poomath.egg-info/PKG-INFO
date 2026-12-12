@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: poomath
+Version: 0.1.0
+Summary:  dix petits outils mathematiques en programmation orienté objet
+Author-email: "ROSETTE P. NIMY" <rosettenimy@gmail.com>
+License: MIT
+Classifier: Programming Language :: Python 3
+Classifier: Topic :: Scientif/Engineering :: Mathematics
+Classifier: Intended Audience :: Education
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown

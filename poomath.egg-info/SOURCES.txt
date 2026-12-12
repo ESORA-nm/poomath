@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+poomath/__init__.py
+poomath/matrice.py
+poomath/polynome.py
+poomath.egg-info/PKG-INFO
+poomath.egg-info/SOURCES.txt
+poomath.egg-info/dependency_links.txt
+poomath.egg-info/top_level.txt
+tests/test_matrice.py
+tests/test_poomath.py
